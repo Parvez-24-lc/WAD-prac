@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore CampusBite breakfast, snacks, and beverage menu with prices.">
+  <title>CampusBite - Food Menu</title>
+</head>
+<body>
+  <header>
+    <h1>CampusBite</h1>
+    <p><em>Browse our daily menu before placing your order.</em></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Food Menu</a></li>
+        <li><a href="order.html">Place Order</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Food Menu</h2>
+    <p>
+      Jump to category:
+      <a href="#breakfast">Breakfast</a> |
+      <a href="#snacks">Snacks &amp; Meals</a> |
+      <a href="#beverages">Beverages</a>
+    </p>
+
+    <section id="breakfast">
+      <h3>Breakfast (8:00 AM – 11:30 AM)</h3>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Morning Breakfast Items</caption>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col">Description</th>
+            <th scope="col">Type</th>
+            <th scope="col">Price (&#8377;)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Idli Sambar (2 pcs)</td>
+            <td>Steamed rice cakes served with hot sambar and coconut chutney</td>
+            <td>Veg</td>
+            <td>40</td>
+          </tr>
+          <tr>
+            <td>Masala Dosa</td>
+            <td>Crispy crepe stuffed with spiced potato filling</td>
+            <td>Veg</td>
+            <td>55</td>
+          </tr>
+          <tr>
+            <td>Poha</td>
+            <td>Flattened rice tossed with peanuts, curry leaves, and lemon</td>
+            <td>Veg</td>
+            <td>35</td>
+          </tr>
+          <tr>
+            <td>Egg Toast</td>
+            <td>Toasted bread topped with seasoned scrambled eggs</td>
+            <td>Egg</td>
+            <td>50</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4"><em>All breakfast items are freshly made to order.</em></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <br>
+
+    <section id="snacks">
+      <h3>Snacks &amp; Meals (11:30 AM – 7:30 PM)</h3>
+      <figure>
+        <img src="biryani.jpg" alt="Freshly prepared biryani served at CampusBite" width="400">
+        <figcaption>Featured Meal: Fresh Biryani</figcaption>
+      </figure>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Quick Bites and Lunch Options</caption>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col">Description</th>
+            <th scope="col">Type</th>
+            <th scope="col">Price (&#8377;)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Veg Sandwich</td>
+            <td>Grilled bread with cucumber, tomato, potato, and mint chutney</td>
+            <td>Veg</td>
+            <td>45</td>
+          </tr>
+          <tr>
+            <td>Samosa (2 pcs)</td>
+            <td>Crispy pastry filled with spiced potatoes and green peas</td>
+            <td>Veg</td>
+            <td>30</td>
+          </tr>
+          <tr>
+            <td>Veg Fried Rice</td>
+            <td>Wok-tossed rice with mixed vegetables and mild soy seasoning</td>
+            <td>Veg</td>
+            <td>80</td>
+          </tr>
+          <tr>
+            <td>Paneer Roll</td>
+            <td>Soft flatbread wrap with grilled paneer and tangy sauce</td>
+            <td>Veg</td>
+            <td>75</td>
+          </tr>
+          <tr>
+            <td>Chicken Roll</td>
+            <td>Spiced chicken wrap with onions and mint mayo</td>
+            <td>Non-Veg</td>
+            <td>90</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <br>
+
+    <section id="beverages">
+      <h3>Beverages (All Day)</h3>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Hot and Cold Drinks</caption>
+        <thead>
+          <tr>
+            <th scope="col">Drink</th>
+            <th scope="col">Serving</th>
+            <th scope="col">Price (&#8377;)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Masala Chai</td>
+            <td>Hot (150 ml)</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td>Filter Coffee</td>
+            <td>Hot (150 ml)</td>
+            <td>25</td>
+          </tr>
+          <tr>
+            <td>Cold Coffee</td>
+            <td>Chilled (250 ml)</td>
+            <td>50</td>
+          </tr>
+          <tr>
+            <td>Fresh Lime Soda</td>
+            <td>Chilled (250 ml)</td>
+            <td>30</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <br>
+
+    <details>
+      <summary>Allergen &amp; Dietary Information</summary>
+      <p>
+        Please inform the canteen staff in the <em>Special Instructions</em> box on the
+        order page if you have nut, dairy, or gluten allergies. Separate utensils are
+        used for vegetarian and non-vegetarian items.
+      </p>
+    </details>
+
+    <p>
+      <strong>Ready to eat?</strong>
+      <a href="order.html">Proceed to Place Order &rarr;</a>
+    </p>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><a href="index.html">Back to Home</a> | <a href="order.html">Place Order</a></p>
+    <p><small>&copy; 2026 CampusBite. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
